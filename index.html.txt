@@ -1,0 +1,39 @@
+
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Care</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Smart Care</h1>
+        <p>منصة إلكترونية وسوار ذكي لمتابعة كبار السن والمرضى</p>
+    </header>
+
+    <section>
+        <h2>ميزات المشروع</h2>
+        <ul>
+            <li>كشف السقوط تلقائيًا مع عدّ تنازلي لإلغاء الإنذار أو طلب المساعدة.</li>
+            <li>إرسال تنبيه تلقائي للجهات الإسعافية عند عدم الاستجابة.</li>
+            <li>متابعة العلامات الحيوية والتاريخ المرضي وقائمة الأدوية.</li>
+            <li>تنبيهات لأفراد العائلة والتذكير بالأدوية وشرب الماء.</li>
+            <li>دعم تخطيط القلب ECG ومتابعة الصحة اليومية.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>رابط الموقع</h2>
+        <p><a href="https://falldetec-a8lkxqnf.manus.space/" target="_blank">زيارة الموقع</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Smart Care</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
